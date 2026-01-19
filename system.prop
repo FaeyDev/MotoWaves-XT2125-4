@@ -1,0 +1,12 @@
+persist.vendor.audio_fx.current=waves
+persist.vendor.audio_fx.waves.maxxsense=true
+persist.vendor.audio_fx.waves.processing=true
+persist.vendor.audio_fx.waves.proc_twks=true
+persist.vendor.audio_fx.waves.systrace=true
+
+# actually they are need to replace libaudioclient.so,
+# libaudioflinger.so, libaudiopolicyenginedefault.so,
+# libaudiopolicymanagerdefault.so,
+# libaudiopolicyservice.so, and libeffects.so from
+# source but will gives softbrick/bootloop.
+
